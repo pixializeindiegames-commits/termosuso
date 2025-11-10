@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Pixialize Memory Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #64ffda;
+            --color-secondary: #0ea5e9;
+            --color-dark: #0f172a;
+            --color-gray: #64748b;
+            --color-light: #fafafa;
+            --color-white: #ffffff;
+            
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 5rem;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: var(--color-dark);
+            background-color: var(--color-white);
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: var(--space-lg) var(--space-md);
+        }
+
+        header {
+            text-align: center;
+            padding: var(--space-xl) var(--space-md) var(--space-lg);
+            background: linear-gradient(135deg, var(--color-dark) 0%, #1e293b 100%);
+            color: var(--color-white);
+            margin-bottom: var(--space-lg);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: -1px;
+            margin-bottom: var(--space-xs);
+        }
+
+        .brand-name {
+            color: var(--color-primary);
+            font-weight: 400;
+        }
+
+        .tagline {
+            font-size: 1rem;
+            color: var(--color-gray);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-top: var(--space-sm);
+        }
+
+        .last-updated {
+            text-align: center;
+            color: var(--color-gray);
+            font-size: 0.875rem;
+            margin-bottom: var(--space-lg);
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--color-dark);
+            margin-top: var(--space-lg);
+            margin-bottom: var(--space-md);
+            padding-bottom: var(--space-xs);
+            border-bottom: 2px solid var(--color-primary);
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: var(--color-dark);
+            margin-top: var(--space-md);
+            margin-bottom: var(--space-sm);
+        }
+
+        p {
+            margin-bottom: var(--space-sm);
+            color: var(--color-dark);
+        }
+
+        ul {
+            margin-bottom: var(--space-sm);
+            padding-left: var(--space-lg);
+        }
+
+        li {
+            margin-bottom: var(--space-xs);
+            color: var(--color-dark);
+        }
+
+        .highlight {
+            background-color: #e0f7fa;
+            padding: var(--space-md);
+            border-left: 4px solid var(--color-primary);
+            border-radius: 4px;
+            margin: var(--space-md) 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+        }
+
+        .warning-box {
+            background-color: #fff3cd;
+            padding: var(--space-md);
+            border-left: 4px solid #ffc107;
+            border-radius: 4px;
+            margin: var(--space-md) 0;
+        }
+
+        .success-box {
+            background-color: #d4edda;
+            padding: var(--space-md);
+            border-left: 4px solid #28a745;
+            border-radius: 4px;
+            margin: var(--space-md) 0;
+        }
+
+        .contact-box {
+            background-color: var(--color-light);
+            padding: var(--space-md);
+            border-radius: 8px;
+            margin-top: var(--space-lg);
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: var(--color-dark);
+            margin-top: 0;
+        }
+
+        .contact-box a {
+            color: var(--color-secondary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-box a:hover {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: var(--space-lg) var(--space-md);
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            margin-top: var(--space-xl);
+        }
+
+        footer p {
+            color: var(--color-gray);
+            font-size: 0.875rem;
+        }
+
+        .section-number {
+            color: var(--color-primary);
+            font-weight: 600;
+            margin-right: var(--space-xs);
+        }
+
+        strong {
+            color: var(--color-dark);
+            font-weight: 600;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: var(--space-md) 0;
+        }
+
+        table th,
+        table td {
+            padding: var(--space-sm);
+            text-align: left;
+            border-bottom: 1px solid var(--color-light);
+        }
+
+        table th {
+            background-color: var(--color-light);
+            font-weight: 600;
+            color: var(--color-dark);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: var(--space-md) var(--space-sm);
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="brand-name">PIXIALIZE</span> MEMORY</h1>
+        <p class="tagline">Política de Privacidade</p>
+    </header>
+
+    <div class="container">
+        <p class="last-updated">Última atualização: 09 de Novembro de 2025</p>
+
+        <div class="success-box">
+            <p><strong>✓ Resumo Rápido:</strong> Pixialize Memory Game respeita sua privacidade. NÃO coletamos dados pessoais, NÃO rastreamos você, NÃO compartilhamos informações. Todos os dados ficam apenas no seu dispositivo. Você está seguro! 🔒</p>
+        </div>
+
+        <section>
+            <h2><span class="section-number">1.</span> Introdução</h2>
+            <p>A <strong>Pixialize Indie</strong> ("nós", "nosso") está comprometida em proteger sua privacidade. Esta Política de Privacidade explica como o aplicativo <strong>Pixialize Memory Game</strong> ("o App") lida com suas informações.</p>
+            <p>Ao usar o App, você concorda com as práticas descritas nesta política.</p>
+        </section>
+
+        <section>
+            <h2><span class="section-number">2.</span> Informações que NÃO Coletamos</h2>
+            <p>O App foi projetado com privacidade em mente. <strong>NÃO coletamos</strong>:</p>
+            <ul>
+                <li>❌ Nome, email ou informações de contato</li>
+                <li>❌ Localização geográfica (GPS)</li>
+                <li>❌ Endereço IP</li>
+                <li>❌ Identificadores de dispositivo únicos</li>
+                <li>❌ Dados de navegação ou comportamento</li>
+                <li>❌ Informações pessoais identificáveis</li>
+                <li>❌ Contatos ou lista de telefone</li>
+                <li>❌ Fotos ou mídia do dispositivo</li>
+                <li>❌ Dados biométricos</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">3.</span> Dados Armazenados Localmente</h2>
+            <p>O App armazena apenas dados de jogo <strong>localmente no seu dispositivo</strong>:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo de Dado</th>
+                        <th>Finalidade</th>
+                        <th>Compartilhado?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Progresso nos níveis</td>
+                        <td>Salvar onde você parou</td>
+                        <td>Não</td>
+                    </tr>
+                    <tr>
+                        <td>Pontuações e recordes</td>
+                        <td>Mostrar suas melhores pontuações</td>
+                        <td>Não</td>
+                    </tr>
+                    <tr>
+                        <td>Preferência de tema</td>
+                        <td>Lembrar se usa modo claro/escuro</td>
+                        <td>Não</td>
+                    </tr>
+                    <tr>
+                        <td>Configurações de jogo</td>
+                        <td>Salvar preferências (som, etc)</td>
+                        <td>Não</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Importante:</strong> Estes dados são armazenados usando tecnologias padrão do Android (SharedPreferences) e permanecem apenas no seu dispositivo. Se você desinstalar o App, eles serão removidos automaticamente.</p>
+        </section>
+
+        <section>
+            <h2><span class="section-number">4.</span> Permissões do App</h2>
+            <p>O App solicita apenas permissões essenciais para funcionar:</p>
+            
+            <h3>Permissões Solicitadas:</h3>
+            <ul>
+                <li><strong>Armazenamento:</strong> Para salvar seu progresso localmente</li>
+                <li><strong>Vibração (opcional):</strong> Para feedback tátil ao jogar</li>
+            </ul>
+
+            <h3>Permissões que NÃO solicitamos:</h3>
+            <ul>
+                <li>❌ Acesso à Internet (o jogo funciona 100% offline)</li>
+                <li>❌ Localização</li>
+                <li>❌ Câmera ou microfone</li>
+                <li>❌ Contatos</li>
+                <li>❌ Fotos ou galeria</li>
+                <li>❌ Chamadas telefônicas</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">5.</span> Conexão com Internet</h2>
+            <p>O App funciona <strong>100% offline</strong>. Não requer conexão com internet para:</p>
+            <ul>
+                <li>Jogar todos os níveis</li>
+                <li>Salvar progresso</li>
+                <li>Usar todas as funcionalidades</li>
+            </ul>
+
+            <div class="warning-box">
+                <p><strong>Nota:</strong> No futuro, caso adicionemos recursos online (como leaderboard), atualizaremos esta política e solicitaremos seu consentimento.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="section-number">6.</span> Compartilhamento de Dados</h2>
+            <p><strong>Nós NÃO compartilhamos seus dados com ninguém.</strong></p>
+            <p>Como não coletamos dados pessoais, não há nada para compartilhar com:</p>
+            <ul>
+                <li>Terceiros</li>
+                <li>Anunciantes</li>
+                <li>Parceiros comerciais</li>
+                <li>Empresas de análise</li>
+                <li>Governos ou autoridades (exceto se legalmente obrigados)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">7.</span> Cookies e Tecnologias de Rastreamento</h2>
+            <p>O App <strong>NÃO usa</strong>:</p>
+            <ul>
+                <li>Cookies</li>
+                <li>Pixels de rastreamento</li>
+                <li>Web beacons</li>
+                <li>SDKs de análise de terceiros</li>
+                <li>Ferramentas de rastreamento comportamental</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">8.</span> Anúncios</h2>
+            <p>Atualmente, o App <strong>não exibe anúncios</strong>.</p>
+            
+            <div class="warning-box">
+                <p><strong>Futuro:</strong> Se adicionarmos anúncios opcionais, serão:</p>
+                <ul style="margin-bottom: 0;">
+                    <li>Não intrusivos e respeitosos</li>
+                    <li>Sem rastreamento de dados pessoais</li>
+                    <li>Opcionais (você pode escolher não assistir)</li>
+                    <li>Claramente identificados</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2><span class="section-number">9.</span> Segurança dos Dados</h2>
+            <p>Embora não coletemos dados pessoais, tomamos medidas para proteger os dados locais do App:</p>
+            <ul>
+                <li>Uso de APIs seguras do Android</li>
+                <li>Armazenamento em área privada do app</li>
+                <li>Sem transmissão de dados pela internet</li>
+                <li>Código ofuscado para prevenir modificações</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">10.</span> Privacidade de Crianças</h2>
+            <p>O App é adequado para todas as idades, incluindo crianças menores de 13 anos.</p>
+            <p>Como não coletamos dados pessoais, cumprimos automaticamente com:</p>
+            <ul>
+                <li>COPPA (Children's Online Privacy Protection Act) - EUA</li>
+                <li>LGPD (Lei Geral de Proteção de Dados) - Brasil</li>
+                <li>GDPR (General Data Protection Regulation) - Europa</li>
+            </ul>
+            <p><strong>Recomendação:</strong> Pais e responsáveis devem supervisionar o uso do dispositivo por menores.</p>
+        </section>
+
+        <section>
+            <h2><span class="section-number">11.</span> Seus Direitos</h2>
+            <p>Como não coletamos dados pessoais, você automaticamente tem controle total sobre suas informações:</p>
+            
+            <h3>Você pode:</h3>
+            <ul>
+                <li><strong>Deletar seus dados:</strong> Desinstale o App e todos os dados locais serão removidos</li>
+                <li><strong>Resetar seu progresso:</strong> Use a opção de reset nas configurações do App</li>
+                <li><strong>Usar sem rastreamento:</strong> Nenhuma conta ou login necessário</li>
+                <li><strong>Jogar offline:</strong> Sem conexão de internet necessária</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="section-number">12.</span> Mudanças nesta Política</h2>
+            <p>Podemos atualizar esta Política de Privacidade ocasionalmente. Mudanças serão:</p>
+            <ul>
+                <li>Publicadas nesta página com nova data de "Última atualização"</li>
+                <li>Notificadas através do App (se forem mudanças significativas)</li>
+                <li>Efetivas imediatamente após publicação</li>
+            </ul>
+            <p>Recomendamos que você revise esta política periodicamente.</p>
+        </section>
+
+        <section>
+            <h2><span class="section-number">13.</span> Transferência Internacional de Dados</h2>
+            <p>Como o App não coleta ou transmite dados, não há transferência internacional de dados.</p>
+            <p>Todos os dados permanecem localmente no seu dispositivo, onde quer que você esteja.</p>
+        </section>
+
+        <div class="success-box" style="margin-top: 2.5rem;">
+            <p><strong>✓ Compromisso com a Privacidade</strong></p>
+            <p>Acreditamos que privacidade é um direito fundamental. Por isso, construímos o Pixialize Memory Game com privacidade por design. Você joga, nós não rastreamos. Simples assim.</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Dúvidas sobre Privacidade?</h3>
+            <p>Se você tiver perguntas sobre esta Política de Privacidade ou sobre como lidamos com dados, entre em contato:</p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:pixializeindiegames@gmail.com">pixializeindiegames@gmail.com</a><br>
+            </p>
+        </div>
+
+        <div class="highlight" style="margin-top: 2.5rem;">
+            <p><strong>Última Palavra:</strong> Sua privacidade é importante para nós. Se você tem alguma preocupação ou pergunta, por favor, entre em contato. Estamos aqui para ajudar!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Pixialize Indie. Todos os direitos reservados.</p>
+        <p style="margin-top: 0.5rem;">Pixelize Memory Game</p>
+        <p style="margin-top: 1rem; font-size: 0.75rem;">
+            <a href="terms-of-service.html" style="color: var(--color-primary); text-decoration: none;">Termos de Uso</a> | 
+            <a href="privacy-policy.html" style="color: var(--color-primary); text-decoration: none;">Política de Privacidade</a>
+        </p>
+    </footer>
+</body>
+</html>
